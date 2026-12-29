@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "name": "像老乡鸡那样做饭",
+  "description": "按烹饪方式归类的菜谱和配料资料，附社区手绘图版参考。",
+  "kind": "文档方案",
+  "status": "已整理",
+  "version": "0.1.0",
+  "formats": [
+    "菜谱",
+    "图文资料",
+    "上游网站"
+  ],
+  "tech": [
+    "Markdown",
+    "Docker"
+  ],
+  "progress": "本机采用 Pandoc 浏览菜谱，原 VitePress 索引脚本缺失。外部链接为上游参考。",
+  "local": [
+    "http://127.0.0.1:4428/README.html"
+  ],
+  "remote": [],
+  "repo": "https://github.com/ZSMSimon/CookLikeHOC",
+  "reference": [
+    "https://cooklikehoc.soilzhu.su/",
+    "https://ai.cooklikehoc.soilzhu.su/"
+  ],
+  "run": "双击「启动本地网站.command」，通过 Pandoc 预览菜谱，默认打开 4428 端口的 README.html。docker_support 文档中的 3001 是容器映射示例，该构建依赖 VitePress，未验证可用性。",
+  "scripts": [
+    "启动本地网站.command"
+  ],
+  "coverImage": "allsites-cover.png",
+  "coverType": "diagram"
+}

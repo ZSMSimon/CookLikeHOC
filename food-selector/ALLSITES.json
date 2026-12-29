@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "name": "菜品选择器",
+  "description": "使用菜品图像选择菜品，组合餐盘并调整每份重量。",
+  "kind": "Web 应用",
+  "status": "原型",
+  "version": "",
+  "formats": [
+    "网页原型"
+  ],
+  "tech": [
+    "React",
+    "Vite",
+    "JavaScript"
+  ],
+  "progress": "已有前端、构建目录、Worker 和设计验收记录。",
+  "local": [
+    "http://127.0.0.1:4429/"
+  ],
+  "remote": [],
+  "repo": "https://github.com/ZSMSimon/CookLikeHOC",
+  "reference": [],
+  "run": "双击「启动本地网站.command」打开 4429 入口，或在 food-selector 目录安装 npm 依赖后运行 npm run dev。已有 dist/client/ 静态构建，网页预览与 Worker 部署分别处理。",
+  "scripts": [
+    "启动本地网站.command"
+  ],
+  "coverImage": "allsites-cover.jpg",
+  "coverType": "screenshot"
+}

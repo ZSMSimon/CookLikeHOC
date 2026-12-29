@@ -4,3 +4,20 @@ node_modules/
 .DS_Store
 Thumbs.db
 debug
+
+/food-selector/dist/
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.log
+
+# 原始溯源报告含联系方式，仅在本地用于重新提取菜品数据。
+/老乡鸡菜品溯源报告 2.0.pdf
